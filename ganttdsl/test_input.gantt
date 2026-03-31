@@ -1,0 +1,52 @@
+title "5-1. KPIと体制構築に向けたロードマップ"
+
+timeline start:2026/04 end:2029/04 unit:3M
+date_display auto
+date_format "YY/MM"
+
+style blue   fill:#BDD7EE stroke:#9DC3E6 text:#000000
+style yellow fill:#FFF2CC stroke:#FFD966 text:#000000
+
+lane HR      "人事側チーム"
+lane NURSE   "保健師"
+lane ADMIN   "事務スタッフ"
+lane DOC_KP  "専属産業医(健保)"
+lane DOC_CO  "専属産業医(会社)"
+lane KNURSE  "健保看護師"
+lane KPI     "KPI測定"
+
+# 人事側チーム
+bar HR1  "Tm発足・現状把握"                                lane:HR    start:2026/04 end:2026/07 style:blue
+bar HR2  "KPI・オペレーション設計"                         lane:HR    start:2026/07 end:2026/10 style:blue
+bar HR3  "産業保健体制 本格スタート・関係部署と連携して対応"  lane:HR    start:2026/10 end:2029/04 style:blue
+
+# 保健師
+bar N1   "選定（派遣）"                  lane:NURSE  start:2026/04 end:2026/07 style:yellow
+bar N2   "派遣での稼働開始"              lane:NURSE  start:2026/07 end:2027/04 style:yellow
+bar N3   "本社配属（適任者がいた場合）"   lane:NURSE  start:2026/10 end:2029/04 style:blue
+
+# 事務スタッフ
+bar A1   "選定（派遣）"                  lane:ADMIN  start:2026/04 end:2026/07 style:yellow
+bar A2   "派遣での稼働開始"              lane:ADMIN  start:2026/07 end:2027/01 style:blue
+bar A3   "本社配属（適任者がいた場合）"   lane:ADMIN  start:2026/10 end:2029/04 style:blue
+
+# 専属産業医(健保)
+bar DK1  "健保所属のまま対応"            lane:DOC_KP start:2026/04 end:2027/10 style:yellow
+bar DK2  "引き継ぎ"                      lane:DOC_KP start:2027/07 end:2027/10 style:yellow
+
+# 専属産業医(会社)
+bar DC1  "採用活動"                      lane:DOC_CO start:2026/07 end:2027/07 style:blue
+bar DC2  "採用活動"                      lane:DOC_CO start:2026/07 end:2027/10 style:blue
+bar DC3  "会社所属として稼働"            lane:DOC_CO start:2027/07 end:2029/04 style:blue
+bar DC4  "会社所属として稼働"            lane:DOC_CO start:2027/10 end:2029/04 style:blue
+
+# 健保看護師
+bar KN1  "診療・健診（現状維持）"        lane:KNURSE start:2026/04 end:2027/04 style:yellow
+bar KN2  "連携体制への移行"              lane:KNURSE start:2027/04 end:2029/04 style:blue
+
+# KPI測定
+bar KP1  "KPI測定の準備"                 lane:KPI    start:2026/04 end:2026/07 style:blue
+bar KP2  "健診・SCデータ集計・WBG報告定例化"  lane:KPI start:2026/07 end:2026/10 style:blue
+bar KP3  "パルスサーベイ実施"            lane:KPI    start:2026/10 end:2029/04 style:blue
+bar KP4  "SC短縮版(23問)へ移行"          lane:KPI    start:2027/04 end:2027/10 style:blue
+bar KP5  "KPI全項目ダッシュボード化"     lane:KPI    start:2027/07 end:2029/04 style:blue
